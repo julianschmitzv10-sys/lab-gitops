@@ -7,7 +7,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://https://github.com/julianschmitzv10-sys/lab-gitops.git
+    repoURL: https://github.com/julianschmitzv10-sys/lab-gitops.git
     targetRevision: main
     path: testing/cluster/gateway-api
 
