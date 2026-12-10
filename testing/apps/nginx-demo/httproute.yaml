@@ -10,7 +10,7 @@ spec:
       sectionName: http
 
   hostnames:
-    - nginx-talos.test
+    - nginx-demo.testing.lab.internal
   rules:
     - matches:
         - path:
