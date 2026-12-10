@@ -4,3 +4,4 @@ kind: Kustomization
 resources:
   - applications/gateway-api.yaml
   - applications/cilium.yaml
+  - applications/nginx-demo.yaml
