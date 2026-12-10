@@ -4,5 +4,6 @@ kind: Kustomization
 resources:
   - lb-ipam/pool.yaml
   - l2-announcements/policy.yaml
+  - gatewayclass.yaml
   - gateways/general/namespaces.yaml
   - gateways/general/general.yaml
