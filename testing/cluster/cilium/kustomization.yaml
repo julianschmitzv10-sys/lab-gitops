@@ -2,6 +2,7 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 
 resources:
+  - gateway-api/standard-install.yaml
   - lb-ipam/pool.yaml
   - l2-announcements/policy.yaml
   - gatewayclass.yaml
